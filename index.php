@@ -2774,6 +2774,27 @@ function setCalendarHints(){
 #cab3_2026_12_7 {
     background-color: #F5A3C7;
 }
+#cab5_2027_1_11 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_12 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_13 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_14 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_15 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_16 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_17 {
+    background-color: #7FC8F8;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -7976,15 +7997,15 @@ END HIDDEN MONTHS -->
   </tr>
   <tr>
     <td id='cab5_2027_1_10'>10</td>
-    <td id='cab5_2027_1_11'>11</td>
-    <td id='cab5_2027_1_12'>12</td>
-    <td id='cab5_2027_1_13'>13</td>
-    <td id='cab5_2027_1_14'>14</td>
-    <td id='cab5_2027_1_15'>15</td>
-    <td id='cab5_2027_1_16'>16</td>
+    <td id='cab5_2027_1_11' title='Nunez Alan (2)'>11</td>
+    <td id='cab5_2027_1_12' title='Nunez Alan (2)'>12</td>
+    <td id='cab5_2027_1_13' title='Nunez Alan (2)'>13</td>
+    <td id='cab5_2027_1_14' title='Nunez Alan (2)'>14</td>
+    <td id='cab5_2027_1_15' title='Nunez Alan (2)'>15</td>
+    <td id='cab5_2027_1_16' title='Nunez Alan (2)'>16</td>
   </tr>
   <tr>
-    <td id='cab5_2027_1_17'>17</td>
+    <td id='cab5_2027_1_17' title='Nunez Alan (2)'>17</td>
     <td id='cab5_2027_1_18' title='Gutierrez Sonia (2) (es cliente)'>18</td>
     <td id='cab5_2027_1_19' title='Gutierrez Sonia (2) (es cliente)'>19</td>
     <td id='cab5_2027_1_20' title='Gutierrez Sonia (2) (es cliente)'>20</td>
