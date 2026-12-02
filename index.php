@@ -2804,6 +2804,18 @@ function setCalendarHints(){
 #cab4_2026_12_7 {
     background-color: #8EC5FF;
 }
+#cab3_2026_12_15 {
+    background-color: #FFB870;
+}
+#cab3_2026_12_16 {
+    background-color: #FFB870;
+}
+#cab3_2026_12_17 {
+    background-color: #FFB870;
+}
+#cab3_2026_12_18 {
+    background-color: #FFB870;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -5823,10 +5835,10 @@ END HIDDEN MONTHS -->
   <tr>
     <td id='cab3_2026_12_13'>13</td>
     <td id='cab3_2026_12_14'>14</td>
-    <td id='cab3_2026_12_15'>15</td>
-    <td id='cab3_2026_12_16'>16</td>
-    <td id='cab3_2026_12_17'>17</td>
-    <td id='cab3_2026_12_18'>18</td>
+    <td id='cab3_2026_12_15' title='Yacante Belen (4)'>15</td>
+    <td id='cab3_2026_12_16' title='Yacante Belen (4)'>16</td>
+    <td id='cab3_2026_12_17' title='Yacante Belen (4)'>17</td>
+    <td id='cab3_2026_12_18' title='Yacante Belen (4)'>18</td>
     <td id='cab3_2026_12_19'>19</td>
   </tr>
   <tr>
