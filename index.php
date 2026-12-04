@@ -2816,6 +2816,30 @@ function setCalendarHints(){
 #cab3_2026_12_18 {
     background-color: #FFB870;
 }
+#cab3_2027_2_6 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_7 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_8 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_9 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_10 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_11 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_12 {
+    background-color: #FF9E8A;
+}
+#cab3_2027_2_13 {
+    background-color: #FF9E8A;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -5958,16 +5982,16 @@ END HIDDEN MONTHS -->
     <td id='cab3_2027_2_3' title='Oddo Eugenia (3)'>3</td>
     <td id='cab3_2027_2_4' title='Oddo Eugenia (3)'>4</td>
     <td id='cab3_2027_2_5' title='Oddo Eugenia (3)'>5</td>
-    <td id='cab3_2027_2_6'>6</td>
+    <td id='cab3_2027_2_6' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>6</td>
   </tr>
   <tr>
-    <td id='cab3_2027_2_7'>7</td>
-    <td id='cab3_2027_2_8'>8</td>
-    <td id='cab3_2027_2_9'>9</td>
-    <td id='cab3_2027_2_10'>10</td>
-    <td id='cab3_2027_2_11'>11</td>
-    <td id='cab3_2027_2_12'>12</td>
-    <td id='cab3_2027_2_13'>13</td>
+    <td id='cab3_2027_2_7' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>7</td>
+    <td id='cab3_2027_2_8' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>8</td>
+    <td id='cab3_2027_2_9' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>9</td>
+    <td id='cab3_2027_2_10' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>10</td>
+    <td id='cab3_2027_2_11' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>11</td>
+    <td id='cab3_2027_2_12' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>12</td>
+    <td id='cab3_2027_2_13' title='Bellagamba Flavia (4) (300 al 30/12 + 600 al 10/1)'>13</td>
   </tr>
   <tr>
     <td id='cab3_2027_2_14'>14</td>
