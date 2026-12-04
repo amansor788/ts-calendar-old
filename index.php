@@ -2840,6 +2840,15 @@ function setCalendarHints(){
 #cab3_2027_2_13 {
     background-color: #FF9E8A;
 }
+#cab2_2026_12_5 {
+    background-color: #B9A6FF;
+}
+#cab2_2026_12_6 {
+    background-color: #B9A6FF;
+}
+#cab2_2026_12_7 {
+    background-color: #B9A6FF;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -4785,11 +4794,11 @@ END HIDDEN MONTHS -->
     <td id='cab2_2026_12_2' class='bloqueada' title='BLOQUEADA - no se alquila'>2</td>
     <td id='cab2_2026_12_3' class='bloqueada' title='BLOQUEADA - no se alquila'>3</td>
     <td id='cab2_2026_12_4' class='bloqueada' title='BLOQUEADA - no se alquila'>4</td>
-    <td id='cab2_2026_12_5'>5</td>
+    <td id='cab2_2026_12_5' title='Dapslaff Jonatan (4)'>5</td>
   </tr>
   <tr>
-    <td id='cab2_2026_12_6'>6</td>
-    <td id='cab2_2026_12_7'>7</td>
+    <td id='cab2_2026_12_6' title='Dapslaff Jonatan (4)'>6</td>
+    <td id='cab2_2026_12_7' title='Dapslaff Jonatan (4)'>7</td>
     <td id='cab2_2026_12_8'>8</td>
     <td id='cab2_2026_12_9'>9</td>
     <td id='cab2_2026_12_10'>10</td>
