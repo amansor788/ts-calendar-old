@@ -2849,6 +2849,21 @@ function setCalendarHints(){
 #cab2_2026_12_7 {
     background-color: #B9A6FF;
 }
+#cab2_2026_12_29 {
+    background-color: #F0E68C;
+}
+#cab2_2026_12_30 {
+    background-color: #F0E68C;
+}
+#cab2_2026_12_31 {
+    background-color: #F0E68C;
+}
+#cab2_2027_1_1 {
+    background-color: #F0E68C;
+}
+#cab2_2027_1_2 {
+    background-color: #F0E68C;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -4826,9 +4841,9 @@ END HIDDEN MONTHS -->
   <tr>
     <td id='cab2_2026_12_27'>27</td>
     <td id='cab2_2026_12_28'>28</td>
-    <td id='cab2_2026_12_29'>29</td>
-    <td id='cab2_2026_12_30'>30</td>
-    <td id='cab2_2026_12_31'>31</td>
+    <td id='cab2_2026_12_29' title='Gonzalez Mariano (2) (con mascota)'>29</td>
+    <td id='cab2_2026_12_30' title='Gonzalez Mariano (2) (con mascota)'>30</td>
+    <td id='cab2_2026_12_31' title='Gonzalez Mariano (2) (con mascota)'>31</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
@@ -4857,8 +4872,8 @@ END HIDDEN MONTHS -->
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
-    <td id='cab2_2027_1_1'>1</td>
-    <td id='cab2_2027_1_2'>2</td>
+    <td id='cab2_2027_1_1' title='Gonzalez Mariano (2) (con mascota)'>1</td>
+    <td id='cab2_2027_1_2' title='Gonzalez Mariano (2) (con mascota)'>2</td>
   </tr>
   <tr>
     <td id='cab2_2027_1_3' title='Casas Nicolas (4) (completa reserva el 6/11)'>3</td>
