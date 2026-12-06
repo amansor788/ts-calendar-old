@@ -2630,16 +2630,16 @@ function setCalendarHints(){
 #cab1_2026_12_26 {
     background-color: #9FE0B0;
 }
-#cab5_2026_12_31 {
+#cab8_2026_12_31 {
     background-color: #AAFFCC;
 }
-#cab5_2027_1_1 {
+#cab8_2027_1_1 {
     background-color: #AAFFCC;
 }
-#cab5_2027_1_2 {
+#cab8_2027_1_2 {
     background-color: #AAFFCC;
 }
-#cab5_2027_1_3 {
+#cab8_2027_1_3 {
     background-color: #AAFFCC;
 }
 #cab5_2026_12_17 {
@@ -2863,6 +2863,21 @@ function setCalendarHints(){
 }
 #cab2_2027_1_2 {
     background-color: #F0E68C;
+}
+#cab5_2026_12_29 {
+    background-color: #FFB86B;
+}
+#cab5_2026_12_30 {
+    background-color: #FFB86B;
+}
+#cab5_2026_12_31 {
+    background-color: #FFB86B;
+}
+#cab5_2027_1_1 {
+    background-color: #FFB86B;
+}
+#cab5_2027_1_2 {
+    background-color: #FFB86B;
 }
 </style>
 </head>
@@ -8021,9 +8036,9 @@ END HIDDEN MONTHS -->
   <tr>
     <td id='cab5_2026_12_27'>27</td>
     <td id='cab5_2026_12_28'>28</td>
-    <td id='cab5_2026_12_29'>29</td>
-    <td id='cab5_2026_12_30'>30</td>
-    <td id='cab5_2026_12_31' title='Quiroga Susana (2)'>31</td>
+    <td id='cab5_2026_12_29' title='Pascali Monica (2) (planta baja - sin escalones)'>29</td>
+    <td id='cab5_2026_12_30' title='Pascali Monica (2) (planta baja - sin escalones)'>30</td>
+    <td id='cab5_2026_12_31' title='Pascali Monica (2) (planta baja - sin escalones)'>31</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
@@ -8052,11 +8067,11 @@ END HIDDEN MONTHS -->
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
-    <td id='cab5_2027_1_1' title='Quiroga Susana (2)'>1</td>
-    <td id='cab5_2027_1_2' title='Quiroga Susana (2)'>2</td>
+    <td id='cab5_2027_1_1' title='Pascali Monica (2) (planta baja - sin escalones)'>1</td>
+    <td id='cab5_2027_1_2' title='Pascali Monica (2) (planta baja - sin escalones)'>2</td>
   </tr>
   <tr>
-    <td id='cab5_2027_1_3' title='Quiroga Susana (2)'>3</td>
+    <td id='cab5_2027_1_3'>3</td>
     <td id='cab5_2027_1_4'>4</td>
     <td id='cab5_2027_1_5'>5</td>
     <td id='cab5_2027_1_6'>6</td>
@@ -11203,7 +11218,7 @@ END HIDDEN MONTHS -->
     <td id='cab8_2026_12_28'>28</td>
     <td id='cab8_2026_12_29'>29</td>
     <td id='cab8_2026_12_30'>30</td>
-    <td id='cab8_2026_12_31'>31</td>
+    <td id='cab8_2026_12_31' title='Quiroga Susana (2)'>31</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
   </tr>
@@ -11232,11 +11247,11 @@ END HIDDEN MONTHS -->
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
-    <td id='cab8_2027_1_1'>1</td>
-    <td id='cab8_2027_1_2'>2</td>
+    <td id='cab8_2027_1_1' title='Quiroga Susana (2)'>1</td>
+    <td id='cab8_2027_1_2' title='Quiroga Susana (2)'>2</td>
   </tr>
   <tr>
-    <td id='cab8_2027_1_3'>3</td>
+    <td id='cab8_2027_1_3' title='Quiroga Susana (2)'>3</td>
     <td id='cab8_2027_1_4'>4</td>
     <td id='cab8_2027_1_5'>5</td>
     <td id='cab8_2027_1_6'>6</td>
