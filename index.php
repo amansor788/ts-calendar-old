@@ -2879,6 +2879,27 @@ function setCalendarHints(){
 #cab5_2027_1_2 {
     background-color: #FFB86B;
 }
+#cab8_2027_1_18 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_19 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_20 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_21 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_22 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_23 {
+    background-color: #FFE066;
+}
+#cab8_2027_1_24 {
+    background-color: #FFE066;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -11270,15 +11291,15 @@ END HIDDEN MONTHS -->
   </tr>
   <tr>
     <td id='cab8_2027_1_17'>17</td>
-    <td id='cab8_2027_1_18'>18</td>
-    <td id='cab8_2027_1_19'>19</td>
-    <td id='cab8_2027_1_20'>20</td>
-    <td id='cab8_2027_1_21'>21</td>
-    <td id='cab8_2027_1_22'>22</td>
-    <td id='cab8_2027_1_23'>23</td>
+    <td id='cab8_2027_1_18' title='Arguello Eliana (2)'>18</td>
+    <td id='cab8_2027_1_19' title='Arguello Eliana (2)'>19</td>
+    <td id='cab8_2027_1_20' title='Arguello Eliana (2)'>20</td>
+    <td id='cab8_2027_1_21' title='Arguello Eliana (2)'>21</td>
+    <td id='cab8_2027_1_22' title='Arguello Eliana (2)'>22</td>
+    <td id='cab8_2027_1_23' title='Arguello Eliana (2)'>23</td>
   </tr>
   <tr>
-    <td id='cab8_2027_1_24'>24</td>
+    <td id='cab8_2027_1_24' title='Arguello Eliana (2)'>24</td>
     <td id='cab8_2027_1_25'>25</td>
     <td id='cab8_2027_1_26'>26</td>
     <td id='cab8_2027_1_27'>27</td>
