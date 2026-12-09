@@ -2900,6 +2900,21 @@ function setCalendarHints(){
 #cab8_2027_1_24 {
     background-color: #FFE066;
 }
+#cab8_2027_1_7 {
+    background-color: #C3A6FF;
+}
+#cab8_2027_1_8 {
+    background-color: #C3A6FF;
+}
+#cab8_2027_1_9 {
+    background-color: #C3A6FF;
+}
+#cab8_2027_1_10 {
+    background-color: #C3A6FF;
+}
+#cab8_2027_1_11 {
+    background-color: #C3A6FF;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -11276,13 +11291,13 @@ END HIDDEN MONTHS -->
     <td id='cab8_2027_1_4'>4</td>
     <td id='cab8_2027_1_5'>5</td>
     <td id='cab8_2027_1_6'>6</td>
-    <td id='cab8_2027_1_7'>7</td>
-    <td id='cab8_2027_1_8'>8</td>
-    <td id='cab8_2027_1_9'>9</td>
+    <td id='cab8_2027_1_7' title='Lupi Ailen (2)'>7</td>
+    <td id='cab8_2027_1_8' title='Lupi Ailen (2)'>8</td>
+    <td id='cab8_2027_1_9' title='Lupi Ailen (2)'>9</td>
   </tr>
   <tr>
-    <td id='cab8_2027_1_10'>10</td>
-    <td id='cab8_2027_1_11'>11</td>
+    <td id='cab8_2027_1_10' title='Lupi Ailen (2)'>10</td>
+    <td id='cab8_2027_1_11' title='Lupi Ailen (2)'>11</td>
     <td id='cab8_2027_1_12'>12</td>
     <td id='cab8_2027_1_13'>13</td>
     <td id='cab8_2027_1_14'>14</td>
