@@ -2936,6 +2936,15 @@ function setCalendarHints(){
 #cab8_2027_1_10 {
     background-color: #FF9E80;
 }
+#cab2_2027_1_15 {
+    background-color: #8FE3A1;
+}
+#cab2_2027_1_16 {
+    background-color: #8FE3A1;
+}
+#cab2_2027_1_17 {
+    background-color: #8FE3A1;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -4962,11 +4971,11 @@ END HIDDEN MONTHS -->
     <td id='cab2_2027_1_12' title='Carrera Sebastian (4)'>12</td>
     <td id='cab2_2027_1_13' title='Carrera Sebastian (4)'>13</td>
     <td id='cab2_2027_1_14' title='Carrera Sebastian (4)'>14</td>
-    <td id='cab2_2027_1_15'>15</td>
-    <td id='cab2_2027_1_16'>16</td>
+    <td id='cab2_2027_1_15' title='Herrear Magali (4) (es cliente (en 2017))'>15</td>
+    <td id='cab2_2027_1_16' title='Herrear Magali (4) (es cliente (en 2017))'>16</td>
   </tr>
   <tr>
-    <td id='cab2_2027_1_17'>17</td>
+    <td id='cab2_2027_1_17' title='Herrear Magali (4) (es cliente (en 2017))'>17</td>
     <td id='cab2_2027_1_18' title='Di Salvo Leonardo (4)'>18</td>
     <td id='cab2_2027_1_19' title='Di Salvo Leonardo (4)'>19</td>
     <td id='cab2_2027_1_20' title='Di Salvo Leonardo (4)'>20</td>
