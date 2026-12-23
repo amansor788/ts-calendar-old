@@ -2774,25 +2774,25 @@ function setCalendarHints(){
 #cab3_2026_12_7 {
     background-color: #F5A3C7;
 }
-#cab6_2027_1_11 {
+#cab8_2027_1_11 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_12 {
+#cab8_2027_1_12 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_13 {
+#cab8_2027_1_13 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_14 {
+#cab8_2027_1_14 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_15 {
+#cab8_2027_1_15 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_16 {
+#cab8_2027_1_16 {
     background-color: #7FC8F8;
 }
-#cab6_2027_1_17 {
+#cab8_2027_1_17 {
     background-color: #7FC8F8;
 }
 #cab4_2026_12_5 {
@@ -2900,20 +2900,41 @@ function setCalendarHints(){
 #cab8_2027_1_24 {
     background-color: #FFE066;
 }
-#cab8_2027_1_7 {
+#cab6_2027_1_7 {
     background-color: #C3A6FF;
+}
+#cab6_2027_1_8 {
+    background-color: #C3A6FF;
+}
+#cab6_2027_1_9 {
+    background-color: #C3A6FF;
+}
+#cab6_2027_1_10 {
+    background-color: #C3A6FF;
+}
+#cab6_2027_1_11 {
+    background-color: #C3A6FF;
+}
+#cab8_2027_1_4 {
+    background-color: #FF9E80;
+}
+#cab8_2027_1_5 {
+    background-color: #FF9E80;
+}
+#cab8_2027_1_6 {
+    background-color: #FF9E80;
+}
+#cab8_2027_1_7 {
+    background-color: #FF9E80;
 }
 #cab8_2027_1_8 {
-    background-color: #C3A6FF;
+    background-color: #FF9E80;
 }
 #cab8_2027_1_9 {
-    background-color: #C3A6FF;
+    background-color: #FF9E80;
 }
 #cab8_2027_1_10 {
-    background-color: #C3A6FF;
-}
-#cab8_2027_1_11 {
-    background-color: #C3A6FF;
+    background-color: #FF9E80;
 }
 </style>
 </head>
@@ -9171,21 +9192,21 @@ END HIDDEN MONTHS -->
     <td id='cab6_2027_1_4'>4</td>
     <td id='cab6_2027_1_5'>5</td>
     <td id='cab6_2027_1_6'>6</td>
-    <td id='cab6_2027_1_7'>7</td>
-    <td id='cab6_2027_1_8'>8</td>
-    <td id='cab6_2027_1_9'>9</td>
+    <td id='cab6_2027_1_7' title='Lupi Ailen (2)'>7</td>
+    <td id='cab6_2027_1_8' title='Lupi Ailen (2)'>8</td>
+    <td id='cab6_2027_1_9' title='Lupi Ailen (2)'>9</td>
   </tr>
   <tr>
-    <td id='cab6_2027_1_10'>10</td>
-    <td id='cab6_2027_1_11' title='Nunez Alan (2)'>11</td>
-    <td id='cab6_2027_1_12' title='Nunez Alan (2)'>12</td>
-    <td id='cab6_2027_1_13' title='Nunez Alan (2)'>13</td>
-    <td id='cab6_2027_1_14' title='Nunez Alan (2)'>14</td>
-    <td id='cab6_2027_1_15' title='Nunez Alan (2)'>15</td>
-    <td id='cab6_2027_1_16' title='Nunez Alan (2)'>16</td>
+    <td id='cab6_2027_1_10' title='Lupi Ailen (2)'>10</td>
+    <td id='cab6_2027_1_11' title='Lupi Ailen (2)'>11</td>
+    <td id='cab6_2027_1_12'>12</td>
+    <td id='cab6_2027_1_13'>13</td>
+    <td id='cab6_2027_1_14'>14</td>
+    <td id='cab6_2027_1_15'>15</td>
+    <td id='cab6_2027_1_16'>16</td>
   </tr>
   <tr>
-    <td id='cab6_2027_1_17' title='Nunez Alan (2)'>17</td>
+    <td id='cab6_2027_1_17'>17</td>
     <td id='cab6_2027_1_18' title='Gutierrez Sonia (2) (es cliente)'>18</td>
     <td id='cab6_2027_1_19' title='Gutierrez Sonia (2) (es cliente)'>19</td>
     <td id='cab6_2027_1_20' title='Gutierrez Sonia (2) (es cliente)'>20</td>
@@ -11288,24 +11309,24 @@ END HIDDEN MONTHS -->
   </tr>
   <tr>
     <td id='cab8_2027_1_3' title='Quiroga Susana (2)'>3</td>
-    <td id='cab8_2027_1_4'>4</td>
-    <td id='cab8_2027_1_5'>5</td>
-    <td id='cab8_2027_1_6'>6</td>
-    <td id='cab8_2027_1_7' title='Lupi Ailen (2)'>7</td>
-    <td id='cab8_2027_1_8' title='Lupi Ailen (2)'>8</td>
-    <td id='cab8_2027_1_9' title='Lupi Ailen (2)'>9</td>
+    <td id='cab8_2027_1_4' title='Avalos Fernando (2)'>4</td>
+    <td id='cab8_2027_1_5' title='Avalos Fernando (2)'>5</td>
+    <td id='cab8_2027_1_6' title='Avalos Fernando (2)'>6</td>
+    <td id='cab8_2027_1_7' title='Avalos Fernando (2)'>7</td>
+    <td id='cab8_2027_1_8' title='Avalos Fernando (2)'>8</td>
+    <td id='cab8_2027_1_9' title='Avalos Fernando (2)'>9</td>
   </tr>
   <tr>
-    <td id='cab8_2027_1_10' title='Lupi Ailen (2)'>10</td>
-    <td id='cab8_2027_1_11' title='Lupi Ailen (2)'>11</td>
-    <td id='cab8_2027_1_12'>12</td>
-    <td id='cab8_2027_1_13'>13</td>
-    <td id='cab8_2027_1_14'>14</td>
-    <td id='cab8_2027_1_15'>15</td>
-    <td id='cab8_2027_1_16'>16</td>
+    <td id='cab8_2027_1_10' title='Avalos Fernando (2)'>10</td>
+    <td id='cab8_2027_1_11' title='Nunez Alan (2)'>11</td>
+    <td id='cab8_2027_1_12' title='Nunez Alan (2)'>12</td>
+    <td id='cab8_2027_1_13' title='Nunez Alan (2)'>13</td>
+    <td id='cab8_2027_1_14' title='Nunez Alan (2)'>14</td>
+    <td id='cab8_2027_1_15' title='Nunez Alan (2)'>15</td>
+    <td id='cab8_2027_1_16' title='Nunez Alan (2)'>16</td>
   </tr>
   <tr>
-    <td id='cab8_2027_1_17'>17</td>
+    <td id='cab8_2027_1_17' title='Nunez Alan (2)'>17</td>
     <td id='cab8_2027_1_18' title='Arguello Eliana (2)'>18</td>
     <td id='cab8_2027_1_19' title='Arguello Eliana (2)'>19</td>
     <td id='cab8_2027_1_20' title='Arguello Eliana (2)'>20</td>
