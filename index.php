@@ -2966,6 +2966,12 @@ function setCalendarHints(){
 #cab5_2027_2_20 {
     background-color: #F9C74F;
 }
+#cab4_2026_12_25 {
+    background-color: #FFB86B;
+}
+#cab4_2026_12_26 {
+    background-color: #FFB86B;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -7057,8 +7063,8 @@ END HIDDEN MONTHS -->
     <td id='cab4_2026_12_22'>22</td>
     <td id='cab4_2026_12_23'>23</td>
     <td id='cab4_2026_12_24'>24</td>
-    <td id='cab4_2026_12_25'>25</td>
-    <td id='cab4_2026_12_26'>26</td>
+    <td id='cab4_2026_12_25' title='Garcia Marcos (4)'>25</td>
+    <td id='cab4_2026_12_26' title='Garcia Marcos (4)'>26</td>
   </tr>
   <tr>
     <td id='cab4_2026_12_27'>27</td>
