@@ -2972,6 +2972,24 @@ function setCalendarHints(){
 #cab4_2026_12_26 {
     background-color: #FFB86B;
 }
+#cab5_2027_1_30 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_1_31 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_2_1 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_2_2 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_2_3 {
+    background-color: #7FC8F8;
+}
+#cab5_2027_2_4 {
+    background-color: #7FC8F8;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -8197,10 +8215,10 @@ END HIDDEN MONTHS -->
     <td id='cab5_2027_1_27' title='Barraza Maria Laura (2) (es cliente (2022))'>27</td>
     <td id='cab5_2027_1_28' title='Barraza Maria Laura (2) (es cliente (2022))'>28</td>
     <td id='cab5_2027_1_29' title='Barraza Maria Laura (2) (es cliente (2022))'>29</td>
-    <td id='cab5_2027_1_30'>30</td>
+    <td id='cab5_2027_1_30' title='Vasallo Sol (2)'>30</td>
   </tr>
   <tr>
-    <td id='cab5_2027_1_31'>31</td>
+    <td id='cab5_2027_1_31' title='Vasallo Sol (2)'>31</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
     <td>&nbsp;</td>
@@ -8229,10 +8247,10 @@ END HIDDEN MONTHS -->
 <tbody>
   <tr>
     <td>&nbsp;</td>
-    <td id='cab5_2027_2_1'>1</td>
-    <td id='cab5_2027_2_2'>2</td>
-    <td id='cab5_2027_2_3'>3</td>
-    <td id='cab5_2027_2_4'>4</td>
+    <td id='cab5_2027_2_1' title='Vasallo Sol (2)'>1</td>
+    <td id='cab5_2027_2_2' title='Vasallo Sol (2)'>2</td>
+    <td id='cab5_2027_2_3' title='Vasallo Sol (2)'>3</td>
+    <td id='cab5_2027_2_4' title='Vasallo Sol (2)'>4</td>
     <td id='cab5_2027_2_5'>5</td>
     <td id='cab5_2027_2_6'>6</td>
   </tr>
