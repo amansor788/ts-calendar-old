@@ -2990,6 +2990,15 @@ function setCalendarHints(){
 #cab5_2027_2_4 {
     background-color: #7FC8F8;
 }
+#cab2_2027_1_28 {
+    background-color: #FF9E80;
+}
+#cab2_2027_1_29 {
+    background-color: #FF9E80;
+}
+#cab2_2027_1_30 {
+    background-color: #FF9E80;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -5033,9 +5042,9 @@ END HIDDEN MONTHS -->
     <td id='cab2_2027_1_25' title='Di Salvo Leonardo (4)'>25</td>
     <td id='cab2_2027_1_26' title='Di Salvo Leonardo (4)'>26</td>
     <td id='cab2_2027_1_27' title='Di Salvo Leonardo (4)'>27</td>
-    <td id='cab2_2027_1_28'>28</td>
-    <td id='cab2_2027_1_29'>29</td>
-    <td id='cab2_2027_1_30'>30</td>
+    <td id='cab2_2027_1_28' title='Salmeron Irene (5)'>28</td>
+    <td id='cab2_2027_1_29' title='Salmeron Irene (5)'>29</td>
+    <td id='cab2_2027_1_30' title='Salmeron Irene (5)'>30</td>
   </tr>
   <tr>
     <td id='cab2_2027_1_31' title='Restelli Diego (4)'>31</td>
