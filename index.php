@@ -3029,6 +3029,15 @@ function setCalendarHints(){
 #cab2_2027_2_13 {
     background-color: #8EC5FF;
 }
+#cab6_2027_1_24 {
+    background-color: #8FE3A1;
+}
+#cab6_2027_1_25 {
+    background-color: #8FE3A1;
+}
+#cab6_2027_1_26 {
+    background-color: #8FE3A1;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -9308,9 +9317,9 @@ END HIDDEN MONTHS -->
     <td id='cab6_2027_1_23' title='Gutierrez Sonia (2) (es cliente)'>23</td>
   </tr>
   <tr>
-    <td id='cab6_2027_1_24'>24</td>
-    <td id='cab6_2027_1_25'>25</td>
-    <td id='cab6_2027_1_26'>26</td>
+    <td id='cab6_2027_1_24' title='Marcial Virginia (2)'>24</td>
+    <td id='cab6_2027_1_25' title='Marcial Virginia (2)'>25</td>
+    <td id='cab6_2027_1_26' title='Marcial Virginia (2)'>26</td>
     <td id='cab6_2027_1_27'>27</td>
     <td id='cab6_2027_1_28'>28</td>
     <td id='cab6_2027_1_29'>29</td>
