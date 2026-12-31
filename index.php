@@ -3038,6 +3038,15 @@ function setCalendarHints(){
 #cab6_2027_1_26 {
     background-color: #8FE3A1;
 }
+#cab6_2027_1_12 {
+    background-color: #F9E27D;
+}
+#cab6_2027_1_13 {
+    background-color: #F9E27D;
+}
+#cab6_2027_1_14 {
+    background-color: #F9E27D;
+}
 </style>
 </head>
 <body onload='setCalendarHints();'>
@@ -9301,9 +9310,9 @@ END HIDDEN MONTHS -->
   <tr>
     <td id='cab6_2027_1_10' title='Lupi Ailen (2)'>10</td>
     <td id='cab6_2027_1_11' title='Lupi Ailen (2)'>11</td>
-    <td id='cab6_2027_1_12'>12</td>
-    <td id='cab6_2027_1_13'>13</td>
-    <td id='cab6_2027_1_14'>14</td>
+    <td id='cab6_2027_1_12' title='Matlega Walter (2) (es cliente)'>12</td>
+    <td id='cab6_2027_1_13' title='Matlega Walter (2) (es cliente)'>13</td>
+    <td id='cab6_2027_1_14' title='Matlega Walter (2) (es cliente)'>14</td>
     <td id='cab6_2027_1_15'>15</td>
     <td id='cab6_2027_1_16'>16</td>
   </tr>
